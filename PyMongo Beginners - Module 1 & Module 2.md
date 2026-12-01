@@ -170,7 +170,7 @@ use companyDB
 show collections
 
 db.employees.find()
-db.employees.findOne({"name": "Sabari"})
+db.employees.findOne({"name": "David"})
 db.employees.countDocuments({})
 db.employees.insertOne({"name": "Alex", "age": 27})
 db.employees.updateOne({"name": "Alex"}, {$set: {"age": 28}})
@@ -185,7 +185,7 @@ Use MongoDB Compass to view databases, collections, and documents visually.
 
 ```json
 {
-    "name": "Sabari",
+    "name": "David",
     "age": 30,
     "role": "Software Engineer"
 }
@@ -216,7 +216,7 @@ CRUD = Create, Read, Update, Delete
 
 ```python
 employees.insert_one({
-    "name": "Sabari",
+    "name": "David",
     "age": 30
 })
 ```
@@ -266,7 +266,7 @@ for doc in employees.find():
 ### Find One Document
 
 ```python
-employees.find_one({"name": "Sabari"})
+employees.find_one({"name": "David"})
 ```
 
 ### Find Using Filter
@@ -427,7 +427,7 @@ Output:
 
 ```json
 {
-    "name": "Sabari"
+    "name": "David"
 }
 ```
 
@@ -439,7 +439,7 @@ Output:
 
 ```python
 employees.update_one(
-    {"name": "Sabari"},
+    {"name": "David"},
     {
         "$set": {
             "age": 31
@@ -466,25 +466,25 @@ employees.update_many(
 ```python
 # Increment a numeric value
 employees.update_one(
-    {"name": "Sabari"},
+    {"name": "David"},
     {"$inc": {"age": 1}}
 )
 
 # Remove a field
 employees.update_one(
-    {"name": "Sabari"},
+    {"name": "David"},
     {"$unset": {"country": ""}}
 )
 
 # Add a value to an array
 employees.update_one(
-    {"name": "Sabari"},
+    {"name": "David"},
     {"$push": {"skills": "MongoDB"}}
 )
 
 # Remove a value from an array
 employees.update_one(
-    {"name": "Sabari"},
+    {"name": "David"},
     {"$pull": {"skills": "MongoDB"}}
 )
 ```
